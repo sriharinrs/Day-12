@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial;
+}
+
+.dashboard{
+    display:grid;
+    grid-template-columns:220px 1fr;
+    min-height:100vh;
+}
+
+.sidebar{
+    background:#333;
+    color:white;
+    padding:20px;
+}
+
+.sidebar h2{
+    margin-bottom:20px;
+}
+
+.sidebar p{
+    margin:15px 0;
+}
+
+.content{
+    padding:20px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.card{
+    background:#ddd;
+    padding:40px;
+    text-align:center;
+    border-radius:8px;
+}
+
+@media(max-width:768px){
+
+.dashboard{
+    grid-template-columns:1fr;
+}
+
+.sidebar{
+    text-align:center;
+}
+
+.cards{
+    grid-template-columns:1fr;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<div class="sidebar">
+
+<h2>Dashboard</h2>
+
+<p>Home</p>
+<p>Analytics</p>
+<p>Users</p>
+<p>Settings</p>
+
+</div>
+
+<div class="content">
+
+<h2>Overview</h2>
+
+<div class="cards">
+
+<div class="card">Sales</div>
+<div class="card">Orders</div>
+<div class="card">Revenue</div>
+<div class="card">Customers</div>
+<div class="card">Products</div>
+<div class="card">Reports</div>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>

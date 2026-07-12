@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+body{
+    font-family:Arial;
+    margin:20px;
+}
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.card{
+    background:#eee;
+    padding:20px;
+    text-align:center;
+    border-radius:8px;
+}
+
+.card img{
+    width:100%;
+}
+
+@media(max-width:768px){
+
+.products{
+    grid-template-columns:1fr;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="products">
+
+<div class="card">
+<img src="">
+<h3>Product 1</h3>
+<p>₹500</p>
+</div>
+
+<div class="card">
+<img src="">
+<h3>Product 2</h3>
+<p>₹700</p>
+</div>
+
+<div class="card">
+<img src="">
+<h3>Product 3</h3>
+<p>₹900</p>
+</div>
+
+</div>
+
+</body>
+</html>

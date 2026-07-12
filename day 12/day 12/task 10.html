@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive Design Tasks</title>
+
+<style>
+
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:lightblue;
+    padding:20px;
+}
+
+/* Task 2 */
+h1{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+/* Task 6 */
+nav{
+    display:flex;
+    justify-content:space-around;
+    background:#333;
+    padding:15px;
+    margin-bottom:30px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+}
+
+/* Task 3 */
+.flex-container{
+    display:flex;
+    gap:20px;
+    margin-bottom:30px;
+}
+
+.flex-box{
+    flex:1;
+    background:orange;
+    padding:40px;
+    text-align:center;
+}
+
+/* Task 4 */
+.two-column{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+    margin-bottom:30px;
+}
+
+.column{
+    background:skyblue;
+    padding:40px;
+    text-align:center;
+}
+
+/* Task 5 */
+img{
+    width:100%;
+    height:auto;
+    margin-bottom:30px;
+}
+
+/* Task 7 */
+.cards{
+    display:flex;
+    gap:20px;
+    margin-bottom:30px;
+}
+
+.card{
+    flex:1;
+    background:#ddd;
+    padding:30px;
+    text-align:center;
+    border-radius:8px;
+}
+
+/* Task 8 */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+    margin-bottom:30px;
+}
+
+.item{
+    background:lightcoral;
+    padding:40px;
+    text-align:center;
+}
+
+/* Task 9 */
+.mobile-first{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+    margin-bottom:30px;
+}
+
+.mobile-first .box{
+    background:lightgreen;
+    padding:40px;
+    text-align:center;
+}
+
+/* Task 10 */
+.page{
+    display:flex;
+    flex-direction:column;
+}
+
+header{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.cards-section{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+    padding:20px;
+}
+
+.cards-section .card{
+    background:#f0f0f0;
+    border:1px solid #ccc;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    /* Task 1 */
+    body{
+        background:lightgreen;
+    }
+
+    /* Task 2 */
+    h1{
+        font-size:26px;
+    }
+
+    /* Task 3 */
+    .flex-container{
+        flex-direction:column;
+    }
+
+    /* Task 4 */
+    .two-column{
+        grid-template-columns:1fr;
+    }
+
+    /* Task 6 */
+    nav{
+        flex-direction:column;
+        align-items:center;
+        gap:15px;
+    }
+
+    /* Task 7 */
+    .cards{
+        flex-direction:column;
+    }
+
+    /* Task 8 */
+    .grid{
+        grid-template-columns:1fr;
+    }
+
+    /* Task 9 */
+    .mobile-first{
+        flex-direction:column;
+    }
+
+    /* Task 10 */
+    .cards-section{
+        grid-template-columns:1fr;
+    }
+}
+
+/* Desktop for Mobile-first Layout */
+
+@media(min-width:769px){
+
+    .mobile-first{
+        flex-direction:row;
+    }
+
+}
+
+</style>
+
+</head>
+<body>
+
+<!-- Task 2 -->
+<h1>Responsive Web Design Tasks</h1>
+
+<!-- Task 6 -->
+<nav>
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="#">Services</a>
+<a href="#">Contact</a>
+</nav>
+
+<!-- Task 3 -->
+<h2>Task 3 - Flex Row to Column</h2>
+
+<div class="flex-container">
+<div class="flex-box">Box 1</div>
+<div class="flex-box">Box 2</div>
+<div class="flex-box">Box 3</div>
+</div>
+
+<!-- Task 4 -->
+<h2>Task 4 - Responsive Two Columns</h2>
+
+<div class="two-column">
+<div class="column">Column 1</div>
+<div class="column">Column 2</div>
+</div>
+
+<!-- Task 5 -->
+<h2>Task 5 - Responsive Image</h2>
+
+<img src="https://via.placeholder.com/900x350" alt="Responsive Image">
+
+<!-- Task 7 -->
+<h2>Task 7 - Responsive Cards</h2>
+
+<div class="cards">
+<div class="card">Card 1</div>
+<div class="card">Card 2</div>
+<div class="card">Card 3</div>
+</div>
+
+<!-- Task 8 -->
+<h2>Task 8 - Responsive Grid</h2>
+
+<div class="grid">
+<div class="item">Item 1</div>
+<div class="item">Item 2</div>
+<div class="item">Item 3</div>
+<div class="item">Item 4</div>
+<div class="item">Item 5</div>
+<div class="item">Item 6</div>
+</div>
+
+<!-- Task 9 -->
+<h2>Task 9 - Mobile First Layout</h2>
+
+<div class="mobile-first">
+<div class="box">Section 1</div>
+<div class="box">Section 2</div>
+<div class="box">Section 3</div>
+</div>
+
+<!-- Task 10 -->
+<div class="page">
+
+<header>
+<h2>Responsive Website</h2>
+</header>
+
+<section class="cards-section">
+<div class="card">Product 1</div>
+<div class="card">Product 2</div>
+<div class="card">Product 3</div>
+<div class="card">Product 4</div>
+<div class="card">Product 5</div>
+<div class="card">Product 6</div>
+</section>
+
+<footer>
+<p> 2026 Responsive Website</p>
+</footer>
+
+</div>
+
+</body>
+</html>
